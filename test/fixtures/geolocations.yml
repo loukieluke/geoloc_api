@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  ip: MyString
+  url: MyString
+  country: MyString
+  region: MyString
+
+two:
+  ip: MyString
+  url: MyString
+  country: MyString
+  region: MyString
